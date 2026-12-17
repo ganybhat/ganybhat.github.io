@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BhāratKeys, paying guest management system | Ganapati Bhat</title>
+  <meta name="description" content="A Laravel 11 SaaS app for PG and hostel owners: beds, bookings with Aadhaar verification, automatic monthly rent, Cashfree payments, maintenance requests and visitor logs.">
+  <link rel="canonical" href="https://ganybhat.github.io/projects/bharatkeys.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="BhāratKeys, paying guest management system">
+  <meta property="og:description" content="Beds, bookings, automatic monthly rent, online payments, maintenance and visitors for PG and hostel owners. Built with Laravel 11, MySQL, AdminLTE and Cashfree.">
+  <meta property="og:url" content="https://ganybhat.github.io/projects/bharatkeys.html">
+  <meta property="og:image" content="https://ganybhat.github.io/assets/images/bharatkeys/dashboard.jpg">
+
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="../">Ganapati Bhat</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#projects">Projects</a>
+        <a href="../#skills">Skills</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="case" style="--project: #0f766e">
+    <header class="case-header">
+      <div class="wrap">
+        <a href="../#projects">All projects</a>
+        <h1>BhāratKeys</h1>
+        <p class="case-kind">Paying guest (PG) management system</p>
+        <p class="case-lead">A web app for owners and managers of paying guest and hostel properties. It replaces registers, spreadsheets and WhatsApp follow-ups with one system for rooms, residents, rent and day-to-day operations.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Backend</dt>
+            <dd>Laravel 11, PHP 8.2, MySQL</dd>
+          </div>
+          <div>
+            <dt>Frontend</dt>
+            <dd>Blade, AdminLTE</dd>
+          </div>
+          <div>
+            <dt>Integrations</dt>
+            <dd>Cashfree payments, Aadhaar eKYC</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="flow" aria-labelledby="flow-title">
+      <div class="wrap">
+        <h2 id="flow-title">From an empty bed to rent collected</h2>
+        <ol>
+          <li>
+            <h3>Bed</h3>
+            <p>Each property is set up as building, wing, floor, room and bed, so every bed can be booked on its own.</p>
+          </li>
+          <li>
+            <h3>Booking</h3>
+            <p>A resident is assigned to a bed after a capacity check, with their ID verified online by Aadhaar OTP.</p>
+          </li>
+          <li>
+            <h3>Rent</h3>
+            <p>On the 1st of every month the app raises a rent invoice with GST and emails it. Residents can pay online.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Every bed at a glance</h2>
+          <p>The dashboard shows total rooms, total and available beds and residents for the selected building, with open maintenance requests beside them.</p>
+          <p>Below that, a map of each floor marks every bed as vacant or booked. Owners with several buildings switch between them from the top bar.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/dashboard.jpg">
+              <img src="../assets/images/bharatkeys/dashboard-960.jpg" srcset="../assets/images/bharatkeys/dashboard-960.jpg 960w, ../assets/images/bharatkeys/dashboard.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="507" alt="Dashboard with room, bed and resident counts, maintenance requests and a floor map of vacant and booked beds">
+            </a>
+            <figcaption>Bed counts and a floor map of vacant and booked beds</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>From building to bed</h2>
+          <p>Rooms have a type that sets how many beds they hold, such as two sharing. In-room facilities like WiFi, AC and a fridge are recorded, along with amenities for each building and wing.</p>
+          <p>Every list can be searched, exported to Excel or printed.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/beds-list.jpg">
+              <img src="../assets/images/bharatkeys/beds-list-960.jpg" srcset="../assets/images/bharatkeys/beds-list-960.jpg 960w, ../assets/images/bharatkeys/beds-list.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="472" loading="lazy" alt="Bed list with room, wing, floor and vacant or booked status">
+            </a>
+            <figcaption>Beds with their room, floor and status</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/rooms.jpg">
+              <img src="../assets/images/bharatkeys/rooms-960.jpg" width="960" height="472" loading="lazy" alt="Room list with room type and capacity, wing, floor and building">
+            </a>
+            <figcaption>Rooms with type and capacity</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/facilities.jpg">
+              <img src="../assets/images/bharatkeys/facilities-960.jpg" width="960" height="533" loading="lazy" alt="List of room facilities such as WiFi, air conditioning and refrigerator">
+            </a>
+            <figcaption>Room facilities</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Bookings with Aadhaar verification</h2>
+          <p>Staff pick a vacant bed and enter the joining date, advance and monthly rent. If the resident is new, their Aadhaar number is verified by OTP through the Cashfree Verification API before their profile is created.</p>
+          <p>Profiles and documents are stored with the resident, and the resident list shows whether each Aadhaar is verified.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/booking-create-aadhar.jpg">
+              <img src="../assets/images/bharatkeys/booking-create-aadhar-960.jpg" srcset="../assets/images/bharatkeys/booking-create-aadhar-960.jpg 960w, ../assets/images/bharatkeys/booking-create-aadhar.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="472" loading="lazy" alt="Booking form with joining date, advance and rent, and an Aadhaar check for the resident">
+            </a>
+            <figcaption>Booking a bed and verifying the resident's Aadhaar</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/booking.jpg">
+              <img src="../assets/images/bharatkeys/booking-960.jpg" width="960" height="472" loading="lazy" alt="Bookings list with book, payments and vacate actions for each bed">
+            </a>
+            <figcaption>Book, take payments or vacate</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/tenants.jpg">
+              <img src="../assets/images/bharatkeys/tenants-960.jpg" width="960" height="472" loading="lazy" alt="Resident list with Aadhaar status and account status">
+            </a>
+            <figcaption>Residents with Aadhaar status</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Rent that bills itself</h2>
+          <p>A scheduled job runs on the 1st of every month. It creates a rent invoice, including GST, for every active booking and emails it to the resident.</p>
+          <p>Residents can pay online through Cashfree, or staff can record cash and other payments. Rent, advance and maintenance charges are tracked separately, and PDF receipts are generated automatically.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/rent-auto-cron.jpg">
+              <img src="../assets/images/bharatkeys/rent-auto-cron-960.jpg" srcset="../assets/images/bharatkeys/rent-auto-cron-960.jpg 960w, ../assets/images/bharatkeys/rent-auto-cron.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="555" loading="lazy" alt="Rent list with a note on monthly automatic generation and the date of the last run">
+            </a>
+            <figcaption>Rent generated automatically each month</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/booking-detail.jpg">
+              <img src="../assets/images/bharatkeys/booking-detail-960.jpg" width="960" height="603" loading="lazy" alt="Booking details with bed, room and floor, and the payment history for each month">
+            </a>
+            <figcaption>Payment history for one booking</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/payment-add.jpg">
+              <img src="../assets/images/bharatkeys/payment-add-960.jpg" width="960" height="603" loading="lazy" alt="Add payment form with amount before GST, month, date, type, mode and status">
+            </a>
+            <figcaption>Recording a payment</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Maintenance requests</h2>
+          <p>Residents raise requests by category, such as food, plumbing, electrical, cleaning or security. Each request moves through new, in progress and closed, with comments, reopening and in-app notifications.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/support-detail.jpg">
+              <img src="../assets/images/bharatkeys/support-detail-960.jpg" srcset="../assets/images/bharatkeys/support-detail-960.jpg 960w, ../assets/images/bharatkeys/support-detail.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="472" loading="lazy" alt="A maintenance request with the resident's message, the admin's reply and a completed notice">
+            </a>
+            <figcaption>A request with replies, marked as completed</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/support-list.jpg">
+              <img src="../assets/images/bharatkeys/support-list-960.jpg" srcset="../assets/images/bharatkeys/support-list-960.jpg 960w, ../assets/images/bharatkeys/support-list.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="472" loading="lazy" alt="Maintenance request list with room, date, category, subject and status">
+            </a>
+            <figcaption>All requests with their status</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Visitors and expenses</h2>
+          <p>The visitor log records who came to see which resident, for how long, and whether they needed an extra bed or food, with attachments. Property expenses are grouped by category.</p>
+          <p>Reports export paid and unpaid rent, payment status, tenancy status, income per building and expenses to Excel.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/visitor-entry.jpg">
+              <img src="../assets/images/bharatkeys/visitor-entry-960.jpg" srcset="../assets/images/bharatkeys/visitor-entry-960.jpg 960w, ../assets/images/bharatkeys/visitor-entry.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="489" loading="lazy" alt="Visitor entry with arrival and departure, resident visited, extra bed and food charges">
+            </a>
+            <figcaption>A visitor entry with stay and charges</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/visitors-list.jpg">
+              <img src="../assets/images/bharatkeys/visitors-list-960.jpg" width="960" height="472" loading="lazy" alt="Visitor list with arrival and departure times">
+            </a>
+            <figcaption>Visitor log</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/bharatkeys/expenses.jpg">
+              <img src="../assets/images/bharatkeys/expenses-960.jpg" width="960" height="472" loading="lazy" alt="Expense list with category, date, room and amount">
+            </a>
+            <figcaption>Expenses by category</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Sold as a subscription</h2>
+          <p>PG companies sign up for a monthly or yearly plan and pay online. Each company sets its own payment gateway, eKYC keys and GST rate.</p>
+          <p>Admins, property managers and residents each get their own view, with fine-grained permissions through Spatie Permission. Lists use Yajra DataTables, exports use Laravel Excel, receipts use mPDF, and documents are stored with Spatie Media Library.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/bharatkeys/saas-package.jpg">
+              <img src="../assets/images/bharatkeys/saas-package-960.jpg" srcset="../assets/images/bharatkeys/saas-package-960.jpg 960w, ../assets/images/bharatkeys/saas-package.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="581" loading="lazy" alt="Subscription plans and settings for the payment gateway, eKYC and GST rate">
+            </a>
+            <figcaption>Subscription plans and gateway settings</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <p class="case-note">Resident names, contact details, Aadhaar numbers and API keys are masked in these screenshots.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Ganapati Bhat</span>
+      <a href="https://github.com/ganybhat">GitHub</a>
+    </div>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-label="Screenshot viewer">
+    <div class="viewer-bar">
+      <p class="viewer-caption" aria-live="polite"></p>
+      <button type="button" data-prev>Previous</button>
+      <button type="button" data-next>Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+    <div class="viewer-body" tabindex="0">
+      <img alt="">
+    </div>
+  </dialog>
+
+  <script src="../assets/js/viewer.js"></script>
+</body>
+</html>
