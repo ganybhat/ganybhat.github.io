@@ -187,6 +187,13 @@ a:hover {
   font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
 }
 
+.hero .hero-role {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
+  font-weight: 600;
+}
+
 .section {
   padding-block: clamp(3rem, 7vw, 5rem);
 }
