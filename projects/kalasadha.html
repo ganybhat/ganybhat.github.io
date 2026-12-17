@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalasadha, student and payment management system | Ganapati Bhat</title>
+  <meta name="description" content="A Laravel, React and Inertia.js application that manages students, monthly fees, teacher payroll and invoices for an arts academy.">
+  <link rel="canonical" href="https://ganybhat.github.io/projects/kalasadha.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kalasadha, student and payment management system">
+  <meta property="og:description" content="Students, monthly fees, teacher payroll and invoices for an arts academy. Built with Laravel 12, React and Inertia.js.">
+  <meta property="og:url" content="https://ganybhat.github.io/projects/kalasadha.html">
+  <meta property="og:image" content="https://ganybhat.github.io/assets/images/kalasadha/course-list.jpg">
+
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="../">Ganapati Bhat</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#projects">Projects</a>
+        <a href="../#skills">Skills</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="case" style="--project: #2e3350">
+    <header class="case-header">
+      <div class="wrap">
+        <a href="../#projects">All projects</a>
+        <h1>Kalasadha</h1>
+        <p class="case-kind">Student and payment management system</p>
+        <p class="case-lead">A web application for an academy that teaches dance, music, yoga and art. It keeps student records, collects monthly fees, works out what each teacher is owed and handles invoices and expenses.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Student records</dt>
+            <dd>230+</dd>
+          </div>
+          <div>
+            <dt>Backend</dt>
+            <dd>Laravel 12</dd>
+          </div>
+          <div>
+            <dt>Frontend</dt>
+            <dd>React, Inertia.js, Tailwind CSS</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="flow" aria-labelledby="flow-title">
+      <div class="wrap">
+        <h2 id="flow-title">How a monthly fee moves through the system</h2>
+        <ol>
+          <li>
+            <h3>Enrolment</h3>
+            <p>A student joins one or more batches. Each batch has its own teacher, schedule and monthly fee.</p>
+          </li>
+          <li>
+            <h3>Payment</h3>
+            <p>Staff record the fee for a month or a quarter, by cash or online. Unpaid months show up as pending.</p>
+          </li>
+          <li>
+            <h3>Teacher's share</h3>
+            <p>Fees are split between teacher and academy by the teacher's percentage, ready for payroll.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Who has paid, and who hasn't</h2>
+          <p>The dashboard counts this month's pending fees by course and lists students who are two or more months behind.</p>
+          <p>Below that, staff can pick any batch and month to see the amount collected, the amount outstanding and the split between teacher and academy.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/dashboard.jpg">
+              <img src="../assets/images/kalasadha/dashboard-960.jpg" srcset="../assets/images/kalasadha/dashboard-960.jpg 960w, ../assets/images/kalasadha/dashboard.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="1847" alt="Dashboard with pending fees by course, overdue students and a batch fee overview">
+            </a>
+            <figcaption>Pending fees, overdue students and collection by batch</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Fee receipts in a few clicks</h2>
+          <p>Typing part of a name or phone number finds the student, with their batches and recent payments in view.</p>
+          <p>The payment form fills in the batch fee, works out 5% GST and accepts monthly or quarterly payments.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/receipt-create2.jpg">
+              <img src="../assets/images/kalasadha/receipt-create2-960.jpg" srcset="../assets/images/kalasadha/receipt-create2-960.jpg 960w, ../assets/images/kalasadha/receipt-create2.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="516" loading="lazy" alt="Receipt screen with a student search result, enrolled batches and recent payments">
+            </a>
+            <figcaption>Finding a student and checking recent payments</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/payment-create.jpg">
+              <img src="../assets/images/kalasadha/payment-create-960.jpg" width="960" height="540" loading="lazy" alt="Payment form with batch, month, amount, GST breakdown and payment mode">
+            </a>
+            <figcaption>Recording a payment with GST</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/receipt-create.jpg">
+              <img src="../assets/images/kalasadha/receipt-create-960.jpg" width="960" height="516" loading="lazy" alt="Receipt screen listing the day's transactions">
+            </a>
+            <figcaption>The day's transactions</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Student records</h2>
+          <p>Each student has a profile with contact details, documents, enrolled batches and full payment history. The list flags incomplete profiles and names the missing detail.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/student-detail.jpg">
+              <img src="../assets/images/kalasadha/student-detail-960.jpg" srcset="../assets/images/kalasadha/student-detail-960.jpg 960w, ../assets/images/kalasadha/student-detail.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="641" loading="lazy" alt="Student profile with enrolled batches and monthly payment history">
+            </a>
+            <figcaption>Profile, enrolled batches and payment history</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/students-list.jpg">
+              <img src="../assets/images/kalasadha/students-list-960.jpg" srcset="../assets/images/kalasadha/students-list-960.jpg 960w, ../assets/images/kalasadha/students-list.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="853" loading="lazy" alt="Student list with courses, batches and profile status">
+            </a>
+            <figcaption>Student list with courses and profile status</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Courses and batches</h2>
+          <p>A course is divided into batches, each with a teacher, timings and a fee. The batch page shows how many students have paid for the month and who is still pending.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/batches.jpg">
+              <img src="../assets/images/kalasadha/batches-960.jpg" srcset="../assets/images/kalasadha/batches-960.jpg 960w, ../assets/images/kalasadha/batches.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="1319" loading="lazy" alt="Batch page with schedule, monthly collection progress and enrolled students">
+            </a>
+            <figcaption>One batch, with the month's collection progress</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/courses.jpg">
+              <img src="../assets/images/kalasadha/courses-960.jpg" width="960" height="726" loading="lazy" alt="Course page listing batches with teacher, schedule and monthly fee">
+            </a>
+            <figcaption>Batches within a course</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/course-list.jpg">
+              <img src="../assets/images/kalasadha/course-list-960.jpg" width="960" height="541" loading="lazy" alt="List of eight courses with number of active batches">
+            </a>
+            <figcaption>All courses</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Teacher payroll</h2>
+          <p>Each teacher has a revenue share percentage. Payroll applies it to the fees from their batches for the month, then tracks what has been paid and the balance due.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/payroll.jpg">
+              <img src="../assets/images/kalasadha/payroll-960.jpg" srcset="../assets/images/kalasadha/payroll-960.jpg 960w, ../assets/images/kalasadha/payroll.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="681" loading="lazy" alt="Payroll table with expected fees, teacher share, amount paid and balance">
+            </a>
+            <figcaption>Share, payments and balance for each teacher</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/teachers-list.jpg">
+              <img src="../assets/images/kalasadha/teachers-list-960.jpg" width="960" height="580" loading="lazy" alt="Teacher list with revenue share and number of batches">
+            </a>
+            <figcaption>Teachers and their revenue share</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/teacher-detail.jpg">
+              <img src="../assets/images/kalasadha/teacher-detail-960.jpg" width="960" height="516" loading="lazy" alt="Teacher profile with assigned batches and payment history">
+            </a>
+            <figcaption>Teacher profile with batches and payments</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Invoices and quotations</h2>
+          <p>The same system issues invoices and quotations for more than one company. Each has line items, shipping, tax and discount, the total in words, default terms and a PDF download.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/invoice-detail.jpg">
+              <img src="../assets/images/kalasadha/invoice-detail-960.jpg" srcset="../assets/images/kalasadha/invoice-detail-960.jpg 960w, ../assets/images/kalasadha/invoice-detail.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="702" loading="lazy" alt="Invoice with payment details, line items, total in words and terms">
+            </a>
+            <figcaption>An invoice, ready to download as a PDF</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/invoice-edit-create.jpg">
+              <img src="../assets/images/kalasadha/invoice-edit-create-960.jpg" width="960" height="1102" loading="lazy" alt="Invoice form with company, customer, line items, tax and discount">
+            </a>
+            <figcaption>Creating and editing an invoice</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/invoice-list.jpg">
+              <img src="../assets/images/kalasadha/invoice-list-960.jpg" width="960" height="1110" loading="lazy" alt="List of invoices and quotations from different companies">
+            </a>
+            <figcaption>Invoices and quotations by company</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Payment reports</h2>
+          <p>Every fee payment can be filtered by date, student, status and payment mode, with totals before and after GST.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/report.jpg">
+              <img src="../assets/images/kalasadha/report-960.jpg" srcset="../assets/images/kalasadha/report-960.jpg 960w, ../assets/images/kalasadha/report.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="2055" loading="lazy" alt="Payment report with filters, totals and a list of payments">
+            </a>
+            <figcaption>Payment report with filters and totals</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Expenses</h2>
+          <p>Salaries, cleaning and utility bills are recorded under categories. A breakdown shows how much of the spending each category accounts for.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/kalasadha/expense-list.jpg">
+              <img src="../assets/images/kalasadha/expense-list-960.jpg" srcset="../assets/images/kalasadha/expense-list-960.jpg 960w, ../assets/images/kalasadha/expense-list.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="563" loading="lazy" alt="Expense list with date filters and spending by category">
+            </a>
+            <figcaption>Expenses with a breakdown by category</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/expense-create.jpg">
+              <img src="../assets/images/kalasadha/expense-create-960.jpg" width="960" height="578" loading="lazy" alt="Add expense form with category, date, amount and details">
+            </a>
+            <figcaption>Adding an expense</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/kalasadha/expense-category.jpg">
+              <img src="../assets/images/kalasadha/expense-category-960.jpg" width="960" height="516" loading="lazy" alt="Expense categories with total spent in each">
+            </a>
+            <figcaption>Expense categories</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <p class="case-note">Names, photos, contact details, bank details and key totals are masked in these screenshots.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Ganapati Bhat</span>
+      <a href="https://github.com/ganybhat">GitHub</a>
+    </div>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-label="Screenshot viewer">
+    <div class="viewer-bar">
+      <p class="viewer-caption" aria-live="polite"></p>
+      <button type="button" data-prev>Previous</button>
+      <button type="button" data-next>Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+    <div class="viewer-body" tabindex="0">
+      <img alt="">
+    </div>
+  </dialog>
+
+  <script src="../assets/js/viewer.js"></script>
+</body>
+</html>

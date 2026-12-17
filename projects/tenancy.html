@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tenancy Management System, property rental software | Ganapati Bhat</title>
+  <meta name="description" content="A Laravel 11 application for a Dubai client that manages buildings, units, tenants, rental contracts, payments and reports.">
+  <link rel="canonical" href="https://ganybhat.github.io/projects/tenancy.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tenancy Management System, property rental software">
+  <meta property="og:description" content="Buildings, units, tenants, rental contracts and payments for a Dubai client. Built with Laravel 11, jQuery and AdminLTE.">
+  <meta property="og:url" content="https://ganybhat.github.io/projects/tenancy.html">
+  <meta property="og:image" content="https://ganybhat.github.io/assets/images/tenancy/dashboard.jpg">
+
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="../">Ganapati Bhat</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../#projects">Projects</a>
+        <a href="../#skills">Skills</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="case" style="--project: #2f6088">
+    <header class="case-header">
+      <div class="wrap">
+        <a href="../#projects">All projects</a>
+        <h1>Tenancy Management System</h1>
+        <p class="case-kind">Property rental software for a Dubai client</p>
+        <p class="case-lead">A web application for renting out flats and shops across many buildings. It keeps track of units, tenants, contracts and rent payments, and reports on what is paid, overdue and about to expire.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Units managed</dt>
+            <dd>600+</dd>
+          </div>
+          <div>
+            <dt>Backend</dt>
+            <dd>Laravel 11</dd>
+          </div>
+          <div>
+            <dt>Frontend</dt>
+            <dd>AdminLTE, jQuery</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="flow" aria-labelledby="flow-title">
+      <div class="wrap">
+        <h2 id="flow-title">From vacant unit to collected rent</h2>
+        <ol>
+          <li>
+            <h3>Unit</h3>
+            <p>A landlord's buildings are set up with their flats and shops. A tenant picks one that is vacant.</p>
+          </li>
+          <li>
+            <h3>Contract</h3>
+            <p>A contract joins landlord, tenant and unit, with the dates, rent, deposit and number of instalments.</p>
+          </li>
+          <li>
+            <h3>Payments</h3>
+            <p>Each cheque or cash payment is recorded against the contract, and anything unpaid appears in the reports.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="feature">
+        <div class="feature-text">
+          <h2>The whole portfolio at a glance</h2>
+          <p>The dashboard counts buildings, units, tenants and active contracts, with vacant units and expiring contracts alongside.</p>
+          <p>It also flags what needs attention: contracts waiting for approval, expired Emirates IDs, court cases and open maintenance requests. A chart compares income and expenses for each quarter across two years.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/dashboard.jpg">
+              <img src="../assets/images/tenancy/dashboard-960.jpg" srcset="../assets/images/tenancy/dashboard-960.jpg 960w, ../assets/images/tenancy/dashboard.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="719" alt="Dashboard with counts of buildings, units, tenants and contracts, and a quarterly income and expense chart">
+            </a>
+            <figcaption>Occupancy, contracts and quarterly income</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Buildings and units</h2>
+          <p>Each building belongs to a landlord and holds its own flats and shops. Units are grouped by category and size, and marked vacant or occupied.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/buildings.jpg">
+              <img src="../assets/images/tenancy/buildings-960.jpg" srcset="../assets/images/tenancy/buildings-960.jpg 960w, ../assets/images/tenancy/buildings.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="1515" loading="lazy" alt="Building page listing shops and flats with category, size and occupancy">
+            </a>
+            <figcaption>One building, with the occupancy of every unit</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/buildings-list.jpg">
+              <img src="../assets/images/tenancy/buildings-list-960.jpg" width="960" height="775" loading="lazy" alt="List of buildings with building number and owner">
+            </a>
+            <figcaption>All buildings and their owners</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/landlord.jpg">
+              <img src="../assets/images/tenancy/landlord-960.jpg" width="960" height="516" loading="lazy" alt="List of landlords with email and phone">
+            </a>
+            <figcaption>Landlords</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Tenant records</h2>
+          <p>A tenant profile holds contact details, passport and Emirates ID, with documents attached by drag and drop.</p>
+          <p>Staff can search by name, building or flat number, and blacklist a tenant when needed.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/tenant.jpg">
+              <img src="../assets/images/tenancy/tenant-960.jpg" srcset="../assets/images/tenancy/tenant-960.jpg 960w, ../assets/images/tenancy/tenant.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="516" loading="lazy" alt="Tenant profile with identity details and uploaded documents">
+            </a>
+            <figcaption>Tenant profile with identity details and documents</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/tenants-list.jpg">
+              <img src="../assets/images/tenancy/tenants-list-960.jpg" width="960" height="1030" loading="lazy" alt="Tenant list with search by name, building or flat number">
+            </a>
+            <figcaption>Searching tenants</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/tenant-create.jpg">
+              <img src="../assets/images/tenancy/tenant-create-960.jpg" width="960" height="915" loading="lazy" alt="Tenant form with identity details, blacklist option and document upload">
+            </a>
+            <figcaption>Editing a tenant and uploading documents</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Contracts and payments</h2>
+          <p>A contract links a tenant to a unit, with its dates, rent, number of instalments and refundable deposit. Each cheque or cash payment is recorded against it with its own status.</p>
+          <p>Contracts can be found by building, flat, tenant, cheque number or amount.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/tenancy-contract-detail.jpg">
+              <img src="../assets/images/tenancy/tenancy-contract-detail-960.jpg" srcset="../assets/images/tenancy/tenancy-contract-detail-960.jpg 960w, ../assets/images/tenancy/tenancy-contract-detail.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="586" loading="lazy" alt="Contract page with unit, dates, rent, instalments, deposit and list of payments">
+            </a>
+            <figcaption>A contract with its instalments</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/contract-list.jpg">
+              <img src="../assets/images/tenancy/contract-list-960.jpg" width="960" height="1385" loading="lazy" alt="Contract list with search, status and cheque date filters">
+            </a>
+            <figcaption>Contracts with approval and status</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/payment.jpg">
+              <img src="../assets/images/tenancy/payment-960.jpg" width="960" height="516" loading="lazy" alt="Payment form with date, amount, type, status and price breakdown">
+            </a>
+            <figcaption>Recording a payment with its breakdown</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Renewals and expiry notices</h2>
+          <p>Contracts close to their end date are listed together. From the list, staff can renew a contract or send the tenant an expiry notice, using an email template they can edit.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/expiring-contracts.jpg">
+              <img src="../assets/images/tenancy/expiring-contracts-960.jpg" srcset="../assets/images/tenancy/expiring-contracts-960.jpg 960w, ../assets/images/tenancy/expiring-contracts.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="905" loading="lazy" alt="Expiring contracts with expiry date and buttons to renew or notify">
+            </a>
+            <figcaption>Expiring contracts, with renew and notify actions</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/email-template.jpg">
+              <img src="../assets/images/tenancy/email-template-960.jpg" srcset="../assets/images/tenancy/email-template-960.jpg 960w, ../assets/images/tenancy/email-template.jpg 1596w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="516" loading="lazy" alt="Email templates screen with the tenancy expiry notification">
+            </a>
+            <figcaption>Editable email templates</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Reports</h2>
+          <p>Reports cover tenancy status, payment status, paid and unpaid rent, expenses and income for each building.</p>
+          <p>The unpaid rent report filters by date, building, payment mode and bank. It marks returned cheques, adds up the outstanding amount, and can be printed or exported to CSV.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/reports.jpg">
+              <img src="../assets/images/tenancy/reports-960.jpg" srcset="../assets/images/tenancy/reports-960.jpg 960w, ../assets/images/tenancy/reports.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="1031" loading="lazy" alt="Unpaid rent report with filters, cheque status and total outstanding amount">
+            </a>
+            <figcaption>Unpaid rent, with returned cheques marked</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/expenses.jpg">
+              <img src="../assets/images/tenancy/expenses-960.jpg" srcset="../assets/images/tenancy/expenses-960.jpg 960w, ../assets/images/tenancy/expenses.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="626" loading="lazy" alt="Expense list with date, amount, purpose and building">
+            </a>
+            <figcaption>Expenses recorded against each building</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Maintenance and staff access</h2>
+          <p>Maintenance requests are logged against a unit, with an approval step and a status such as new or ongoing.</p>
+          <p>Staff accounts have admin, editor or reporter roles. Agents have their own records, and an activity log is kept.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot shot-main">
+            <a href="../assets/images/tenancy/maintenance-request.jpg">
+              <img src="../assets/images/tenancy/maintenance-request-960.jpg" srcset="../assets/images/tenancy/maintenance-request-960.jpg 960w, ../assets/images/tenancy/maintenance-request.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="516" loading="lazy" alt="Maintenance requests with unit, approval and status">
+            </a>
+            <figcaption>Maintenance requests by unit</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="../assets/images/tenancy/role.jpg">
+              <img src="../assets/images/tenancy/role-960.jpg" srcset="../assets/images/tenancy/role-960.jpg 960w, ../assets/images/tenancy/role.jpg 1920w" sizes="(max-width: 820px) 92vw, 750px" width="960" height="516" loading="lazy" alt="Roles screen listing admin, editor and reporter">
+            </a>
+            <figcaption>User roles</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <p class="case-note">The client's name, personal details, ID numbers, building names, cheque numbers and income figures are masked in these screenshots.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Ganapati Bhat</span>
+      <a href="https://github.com/ganybhat">GitHub</a>
+    </div>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-label="Screenshot viewer">
+    <div class="viewer-bar">
+      <p class="viewer-caption" aria-live="polite"></p>
+      <button type="button" data-prev>Previous</button>
+      <button type="button" data-next>Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+    <div class="viewer-body" tabindex="0">
+      <img alt="">
+    </div>
+  </dialog>
+
+  <script src="../assets/js/viewer.js"></script>
+</body>
+</html>
